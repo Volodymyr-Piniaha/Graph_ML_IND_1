@@ -1,0 +1,11 @@
+torch
+torchvision
+torchaudio
+torch-geometric
+networkx
+pandas
+numpy
+matplotlib
+scikit-learn
+tqdm
+notebook
